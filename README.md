@@ -126,9 +126,9 @@ Agora você poderá chamar o comando `ir` passando seus argumentos:
 
 1. Clone o repositório
 
--   Use o comando: `git clone git@github.com:tryber/python-0x-projeto-inventory-report.git`
+-   Use o comando: `git clone git@github.com:tryber/python-035-python-projeto-inventory-report.git`
 -   Entre na pasta do repositório que você acabou de clonar:
-    -   `cd python-0x-projeto-inventory-report`
+    -   `cd python-035-python-projeto-inventory-report`
 
 2. Crie o ambiente virtual para o projeto
 
@@ -216,7 +216,7 @@ Para sinalizar que o seu projeto está pronto para o _'Code Review'_ dos seus co
 
 -   No menu à direita, clique no _link_ **'Assignees'** e escolha **o seu usuário**;
 
--   No menu à direita, clique no _link_ **'Reviewers'** e digite `students`, selecione o time `tryber/students-sd-0x`.
+-   No menu à direita, clique no _link_ **'Reviewers'** e digite `students`, selecione o time `tryber/students-sd-035-python`.
 
 Caso tenha alguma dúvida, [aqui tem um vídeo explicativo](https://vimeo.com/362189205).
 
@@ -345,7 +345,7 @@ Você sabia que o LinkedIn é a principal rede social profissional e compartilha
 Ao finalizar e submeter o projeto, não se esqueça de avaliar sua experiência preenchendo o formulário.
 **Leva menos de 3 minutos!**
 
-[Formulário de avaliação do projeto](https://be-trybe.typeform.com/to/ZTeR4IbH)
+[Formulário de avaliação do projeto](https://be-trybe.typeform.com/to/ZTeR4IbH#cohort_hidden=CH35-PYTHON&template=betrybe/python-0x-projeto-inventory-report)
 
 </details>
 
