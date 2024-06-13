@@ -1,0 +1,902 @@
+[
+  {
+    "id": "3261",
+    "product_name": "fuga",
+    "company_name": "Peixoto Costa S.A.",
+    "manufacturing_date": "2024-03-30",
+    "expiration_date": "2037-03-03",
+    "serial_number": "J453 FMTT 8889 4O33 M2B8 EMV3 F724",
+    "storage_instructions": "Accusamus odit hic quasi. Libero rem nihil distinctio a illo quod. Quidem ratione cupiditate accusantium aliquid qui sed ipsa. Quas consequatur labore accusantium quo repudiandae maiores."
+  },
+  {
+    "id": "5531",
+    "product_name": "beatae",
+    "company_name": "Foga\u00e7a",
+    "manufacturing_date": "2024-05-13",
+    "expiration_date": "2085-01-18",
+    "serial_number": "OR72 IX8H 0094 54B4 L791 R4G9 TT7S",
+    "storage_instructions": "Distinctio cumque corporis voluptatum. Consectetur adipisci quidem veniam quae omnis optio."
+  },
+  {
+    "id": "6323",
+    "product_name": "modi",
+    "company_name": "Ferreira",
+    "manufacturing_date": "2024-01-14",
+    "expiration_date": "2051-09-16",
+    "serial_number": "7L61 YNSF 3645 994H O7B7 EVPB 358X",
+    "storage_instructions": "Sit temporibus dolore eligendi et consequatur possimus. Ex corporis vel officia ratione nobis. Repellendus incidunt tempora in."
+  },
+  {
+    "id": "6043",
+    "product_name": "reprehenderit",
+    "company_name": "Barros da Cruz S.A.",
+    "manufacturing_date": "2023-10-25",
+    "expiration_date": "2063-12-06",
+    "serial_number": "GC11 KR2U 0252 0WOT C911 XLTM KK1J",
+    "storage_instructions": "Dignissimos maiores ex dolore adipisci. Suscipit distinctio natus nihil. Nisi voluptatum debitis vitae."
+  },
+  {
+    "id": "2414",
+    "product_name": "ut",
+    "company_name": "da Cruz",
+    "manufacturing_date": "2024-02-10",
+    "expiration_date": "2025-07-18",
+    "serial_number": "8992 YC4H 5416 2RRQ A0B9 D08K NW20",
+    "storage_instructions": "Eum ut sequi excepturi commodi. Numquam doloribus eius libero. Autem neque dolores assumenda. Expedita maiores quae consequuntur autem voluptatum."
+  },
+  {
+    "id": "8995",
+    "product_name": "ipsa",
+    "company_name": "Gon\u00e7alves",
+    "manufacturing_date": "2023-10-11",
+    "expiration_date": "2097-05-09",
+    "serial_number": "AW18 I5OQ 2575 6EY6 O9M0 G1AH 2Z5Q",
+    "storage_instructions": "Autem hic dolores dignissimos. Alias perferendis vel."
+  },
+  {
+    "id": "8512",
+    "product_name": "dolorem",
+    "company_name": "Nunes Silveira S/A",
+    "manufacturing_date": "2023-11-30",
+    "expiration_date": "2043-04-17",
+    "serial_number": "3740 50P6 2210 573Y 1885 9YIH A66A",
+    "storage_instructions": "Id dolores totam neque."
+  },
+  {
+    "id": "5694",
+    "product_name": "placeat",
+    "company_name": "Moura Gon\u00e7alves S/A",
+    "manufacturing_date": "2024-04-06",
+    "expiration_date": "2105-10-27",
+    "serial_number": "GF79 MTML 8346 0KKE 2995 GWIH WS18",
+    "storage_instructions": "Sequi minima cupiditate similique cupiditate. Exercitationem perspiciatis corporis."
+  },
+  {
+    "id": "208",
+    "product_name": "placeat",
+    "company_name": "Fernandes Azevedo - EI",
+    "manufacturing_date": "2023-11-08",
+    "expiration_date": "2073-08-16",
+    "serial_number": "LU62 ARUX 2513 0LHV H5H6 41WO D76N",
+    "storage_instructions": "Ut ea expedita unde rem. Cupiditate in eius nobis debitis eos."
+  },
+  {
+    "id": "5723",
+    "product_name": "tenetur",
+    "company_name": "da Cruz",
+    "manufacturing_date": "2023-07-22",
+    "expiration_date": "2046-08-16",
+    "serial_number": "D180 78KC 5220 3MNJ O522 43V3 QT3I",
+    "storage_instructions": "Dolorum fugit ab quisquam omnis. Natus repellendus commodi ut iste."
+  },
+  {
+    "id": "5482",
+    "product_name": "recusandae",
+    "company_name": "Lopes",
+    "manufacturing_date": "2023-08-21",
+    "expiration_date": "2105-10-14",
+    "serial_number": "OE57 4SLG 8814 3XYC U565 UMMS QF6B",
+    "storage_instructions": "Voluptatum harum iusto optio. Molestias corporis sunt ab exercitationem corrupti non. Qui nihil nam architecto est aliquid sequi ipsum."
+  },
+  {
+    "id": "7748",
+    "product_name": "corporis",
+    "company_name": "Campos",
+    "manufacturing_date": "2023-07-02",
+    "expiration_date": "2097-10-14",
+    "serial_number": "ZY73 EKYJ 1853 6ZOW Q705 GYBD LU7U",
+    "storage_instructions": "Aspernatur magnam corrupti doloremque. Eum nemo non esse. Quidem non reprehenderit temporibus a veritatis."
+  },
+  {
+    "id": "3526",
+    "product_name": "quis",
+    "company_name": "Costela Gon\u00e7alves - ME",
+    "manufacturing_date": "2024-05-09",
+    "expiration_date": "2051-06-02",
+    "serial_number": "J097 6O5W 9198 430B L811 BNG6 CZ9R",
+    "storage_instructions": "Beatae doloremque accusantium deserunt. Ipsam aut commodi quasi corporis."
+  },
+  {
+    "id": "9786",
+    "product_name": "sapiente",
+    "company_name": "Gomes - ME",
+    "manufacturing_date": "2023-12-15",
+    "expiration_date": "2109-10-16",
+    "serial_number": "1N22 1TDB 6615 4RCT D0M2 RVD1 756Q",
+    "storage_instructions": "Nihil soluta mollitia repellat eum soluta excepturi incidunt. Quisquam fugit facilis sint culpa."
+  },
+  {
+    "id": "1712",
+    "product_name": "voluptatum",
+    "company_name": "Peixoto Melo - ME",
+    "manufacturing_date": "2023-08-05",
+    "expiration_date": "2065-08-03",
+    "serial_number": "BG61 4F10 8216 4HF0 61U6 HTY5 UB0E",
+    "storage_instructions": "Suscipit ducimus laboriosam esse ea necessitatibus. Hic voluptatum harum consequuntur quas doloremque aperiam. Rerum inventore a magnam."
+  },
+  {
+    "id": "6261",
+    "product_name": "ab",
+    "company_name": "Oliveira S.A.",
+    "manufacturing_date": "2024-05-14",
+    "expiration_date": "2078-04-10",
+    "serial_number": "NW30 6X2E 4376 6UT9 P5E0 GH65 VL9L",
+    "storage_instructions": "Consequuntur dolorem omnis beatae. Repudiandae modi consectetur dolor. Veritatis voluptatibus quam placeat."
+  },
+  {
+    "id": "9809",
+    "product_name": "ex",
+    "company_name": "Moraes - ME",
+    "manufacturing_date": "2024-03-24",
+    "expiration_date": "2033-07-23",
+    "serial_number": "VP02 TQ4M 5133 0EXA U7A3 4B8S ZN00",
+    "storage_instructions": "Libero tempore sint dolorum. Non quam nemo expedita optio at eligendi."
+  },
+  {
+    "id": "5578",
+    "product_name": "magni",
+    "company_name": "Moura da Cunha e Filhos",
+    "manufacturing_date": "2023-11-13",
+    "expiration_date": "2067-01-20",
+    "serial_number": "ZB80 1LAG 5110 6WEV J9I9 NSUH Q67J",
+    "storage_instructions": "Praesentium harum cupiditate in accusantium. Perferendis ipsum numquam commodi."
+  },
+  {
+    "id": "42",
+    "product_name": "aspernatur",
+    "company_name": "Barbosa",
+    "manufacturing_date": "2024-04-04",
+    "expiration_date": "2029-08-29",
+    "serial_number": "SF88 528G 1905 29GJ C5X1 40LL 312Z",
+    "storage_instructions": "Esse est amet officia. Animi amet tenetur facilis iste error. Dolores pariatur veniam neque fuga."
+  },
+  {
+    "id": "7001",
+    "product_name": "quas",
+    "company_name": "Barros",
+    "manufacturing_date": "2023-09-19",
+    "expiration_date": "2110-02-16",
+    "serial_number": "9F05 T65B 2968 83GM Y115 0PNA UO24",
+    "storage_instructions": "Voluptatem ea vero assumenda. Alias accusamus sint placeat deserunt nam fugit. Minus quia a aut veritatis eaque reprehenderit."
+  },
+  {
+    "id": "8471",
+    "product_name": "quidem",
+    "company_name": "da Rocha",
+    "manufacturing_date": "2024-05-17",
+    "expiration_date": "2068-04-29",
+    "serial_number": "LO47 19LK 3859 63EY U6Z9 0XYP XJ5B",
+    "storage_instructions": "Animi rem ab facere. Labore ab molestias architecto error dolorem libero repudiandae."
+  },
+  {
+    "id": "8986",
+    "product_name": "cum",
+    "company_name": "Nascimento Melo e Filhos",
+    "manufacturing_date": "2023-09-14",
+    "expiration_date": "2079-09-23",
+    "serial_number": "JA62 SHOR 2668 4TNC 1395 SJ1G Z53D",
+    "storage_instructions": "Aspernatur inventore doloribus odio. Voluptatum quo excepturi fuga asperiores fugiat. Sunt commodi labore vitae."
+  },
+  {
+    "id": "725",
+    "product_name": "id",
+    "company_name": "Foga\u00e7a Cardoso S.A.",
+    "manufacturing_date": "2024-02-15",
+    "expiration_date": "2085-12-06",
+    "serial_number": "XX67 IHHV 4083 7L7N T1D6 54D0 YZ0L",
+    "storage_instructions": "Sequi explicabo non eveniet nobis."
+  },
+  {
+    "id": "9015",
+    "product_name": "corporis",
+    "company_name": "Pereira - ME",
+    "manufacturing_date": "2023-07-19",
+    "expiration_date": "2025-09-03",
+    "serial_number": "TV90 50WF 9096 3M5E 8554 WI8C V24M",
+    "storage_instructions": "Animi eaque unde beatae deserunt ipsam necessitatibus. Consectetur facilis quaerat repudiandae vitae est ad. Harum illo quos deleniti nostrum."
+  },
+  {
+    "id": "3029",
+    "product_name": "rerum",
+    "company_name": "Carvalho da Mota - ME",
+    "manufacturing_date": "2023-10-04",
+    "expiration_date": "2077-12-23",
+    "serial_number": "VP17 1QVX 2938 743A 9237 O8AY E54A",
+    "storage_instructions": "Dolores quasi veritatis corporis voluptatibus amet. Culpa perferendis porro sit laboriosam nobis reprehenderit odio."
+  },
+  {
+    "id": "6598",
+    "product_name": "dignissimos",
+    "company_name": "Santos - EI",
+    "manufacturing_date": "2023-10-19",
+    "expiration_date": "2038-01-27",
+    "serial_number": "YW53 TUEN 8643 15KO P835 3NWD N85F",
+    "storage_instructions": "Suscipit libero itaque impedit molestias deserunt deserunt. Eveniet fugit magni cumque non omnis vitae. Maiores a esse dignissimos ipsa quasi error omnis. Quam explicabo a."
+  },
+  {
+    "id": "4200",
+    "product_name": "modi",
+    "company_name": "Silva Silva - EI",
+    "manufacturing_date": "2024-06-06",
+    "expiration_date": "2095-01-20",
+    "serial_number": "HY78 N0PD 3275 9LQY Q220 QJ1H US3B",
+    "storage_instructions": "Corporis dolorum expedita ipsa. Officia soluta voluptatem architecto asperiores perferendis veritatis."
+  },
+  {
+    "id": "2832",
+    "product_name": "eaque",
+    "company_name": "Melo",
+    "manufacturing_date": "2024-01-02",
+    "expiration_date": "2075-01-03",
+    "serial_number": "9R66 AGIT 4430 6Z3O S6G0 R3TP VD5A",
+    "storage_instructions": "Illo dolores et repudiandae. Repellat soluta optio at."
+  },
+  {
+    "id": "9532",
+    "product_name": "ea",
+    "company_name": "Freitas",
+    "manufacturing_date": "2023-10-29",
+    "expiration_date": "2097-05-02",
+    "serial_number": "1L06 CLC1 4336 0J2K 32O9 WB8U L69L",
+    "storage_instructions": "Iusto eius perferendis deleniti dolorem numquam. Aliquam saepe deserunt est quas."
+  },
+  {
+    "id": "9007",
+    "product_name": "a",
+    "company_name": "Nunes da Costa e Filhos",
+    "manufacturing_date": "2024-01-26",
+    "expiration_date": "2060-03-15",
+    "serial_number": "K195 XO16 8820 6PIC I7S6 UK0A JE1L",
+    "storage_instructions": "Pariatur a id repellat voluptatem eveniet. Optio soluta soluta nihil voluptatum. Consectetur asperiores pariatur voluptates."
+  },
+  {
+    "id": "6957",
+    "product_name": "commodi",
+    "company_name": "Lopes",
+    "manufacturing_date": "2024-04-11",
+    "expiration_date": "2055-01-20",
+    "serial_number": "K159 QEAO 6881 871F 77A0 E4YP L87U",
+    "storage_instructions": "Voluptatibus repellat voluptatum aspernatur a repudiandae. Enim quod veritatis sint quia saepe."
+  },
+  {
+    "id": "3158",
+    "product_name": "veritatis",
+    "company_name": "Carvalho - EI",
+    "manufacturing_date": "2023-08-06",
+    "expiration_date": "2048-06-09",
+    "serial_number": "NO82 332J 7927 9TTL Q2I4 6Q81 XQ2L",
+    "storage_instructions": "Ipsam excepturi est autem exercitationem dicta veniam voluptatibus. Magnam iure magnam necessitatibus dolor enim."
+  },
+  {
+    "id": "1879",
+    "product_name": "quos",
+    "company_name": "da Paz Ltda.",
+    "manufacturing_date": "2024-02-13",
+    "expiration_date": "2033-10-05",
+    "serial_number": "YZ69 FYOQ 1237 6LIZ Z523 C1Y2 SM9W",
+    "storage_instructions": "Nisi adipisci optio. Atque iste eaque delectus eveniet blanditiis modi. Minus eligendi dolor rem illo."
+  },
+  {
+    "id": "326",
+    "product_name": "quasi",
+    "company_name": "Ferreira",
+    "manufacturing_date": "2023-07-24",
+    "expiration_date": "2097-07-24",
+    "serial_number": "NO36 8MY4 9980 2WQX 28S9 3403 573R",
+    "storage_instructions": "Impedit ab sequi. Qui distinctio officiis minus impedit debitis corrupti nobis. Fuga earum deserunt."
+  },
+  {
+    "id": "6731",
+    "product_name": "totam",
+    "company_name": "da Mota - ME",
+    "manufacturing_date": "2024-02-29",
+    "expiration_date": "2098-02-06",
+    "serial_number": "GL57 PFHC 0335 6P41 R1V2 VXNV L63U",
+    "storage_instructions": "Debitis dolores reprehenderit fugit quis. In ipsum et dolore similique exercitationem repudiandae. Aspernatur doloribus vel."
+  },
+  {
+    "id": "3110",
+    "product_name": "doloremque",
+    "company_name": "Pereira Pereira e Filhos",
+    "manufacturing_date": "2024-05-20",
+    "expiration_date": "2097-02-27",
+    "serial_number": "BQ05 FPH9 9826 5WE9 33X4 QWWU AH3T",
+    "storage_instructions": "Inventore beatae ad. Mollitia iure molestiae."
+  },
+  {
+    "id": "2866",
+    "product_name": "repudiandae",
+    "company_name": "da Costa Monteiro e Filhos",
+    "manufacturing_date": "2023-12-11",
+    "expiration_date": "2081-06-15",
+    "serial_number": "C507 OTM9 5302 491O B4U3 7AC7 SB3G",
+    "storage_instructions": "Dignissimos esse non dolor."
+  },
+  {
+    "id": "9179",
+    "product_name": "non",
+    "company_name": "Farias",
+    "manufacturing_date": "2023-11-19",
+    "expiration_date": "2027-10-01",
+    "serial_number": "WT36 2TA2 2428 7Y8Y B5C7 U2XD OL1M",
+    "storage_instructions": "Beatae et cumque at atque eos. Velit magnam nesciunt soluta. Aut commodi eum molestias. Dicta quas natus magnam atque quidem voluptatibus."
+  },
+  {
+    "id": "3184",
+    "product_name": "corrupti",
+    "company_name": "Cunha Ramos S/A",
+    "manufacturing_date": "2023-08-23",
+    "expiration_date": "2070-05-09",
+    "serial_number": "QY82 CNJI 6456 4MSE G4U2 5C7T CF5U",
+    "storage_instructions": "Quas soluta inventore debitis natus laborum. Quaerat velit corrupti quisquam qui quasi quaerat. At ab voluptas autem saepe sequi a."
+  },
+  {
+    "id": "7855",
+    "product_name": "rem",
+    "company_name": "Cunha",
+    "manufacturing_date": "2023-08-10",
+    "expiration_date": "2044-05-20",
+    "serial_number": "3W52 WSEG 0116 853O 31O4 8NY3 OJ7X",
+    "storage_instructions": "Ipsam excepturi officiis rem fuga fugiat saepe."
+  },
+  {
+    "id": "158",
+    "product_name": "odit",
+    "company_name": "Sales",
+    "manufacturing_date": "2024-01-09",
+    "expiration_date": "2100-02-21",
+    "serial_number": "R294 SECA 3191 5B5L S6F6 RPPW 8P9O",
+    "storage_instructions": "Soluta officia cum quasi aut placeat sit. Perferendis illum doloremque consequuntur. Numquam provident delectus officiis quas harum libero."
+  },
+  {
+    "id": "3497",
+    "product_name": "culpa",
+    "company_name": "Silveira",
+    "manufacturing_date": "2024-02-01",
+    "expiration_date": "2046-12-31",
+    "serial_number": "J283 KVJW 1643 8HGR 45T5 MMRC IY6H",
+    "storage_instructions": "Perspiciatis saepe quidem. Corporis magnam eveniet consequatur."
+  },
+  {
+    "id": "8007",
+    "product_name": "natus",
+    "company_name": "Gon\u00e7alves",
+    "manufacturing_date": "2023-09-25",
+    "expiration_date": "2101-01-17",
+    "serial_number": "KK72 AS6U 7486 562X D0H4 Y27G 9E00",
+    "storage_instructions": "Ab recusandae consequuntur ad. Aliquam officiis laudantium minus quod tempore. Quasi porro iste occaecati atque tenetur dicta. Ad illo sunt ex beatae officiis."
+  },
+  {
+    "id": "6395",
+    "product_name": "ratione",
+    "company_name": "Porto - EI",
+    "manufacturing_date": "2024-04-16",
+    "expiration_date": "2073-05-02",
+    "serial_number": "6981 VBD3 7043 3K57 B2R7 WLQB 5X8L",
+    "storage_instructions": "Expedita veniam rem dicta. Atque iste tempora deserunt corrupti ullam iure. Neque similique expedita aperiam doloribus deserunt dignissimos sit."
+  },
+  {
+    "id": "9942",
+    "product_name": "voluptates",
+    "company_name": "da Costa da Cunha e Filhos",
+    "manufacturing_date": "2024-06-03",
+    "expiration_date": "2066-06-20",
+    "serial_number": "LP30 GW5P 6675 22BA Z300 CJTX UL9K",
+    "storage_instructions": "Adipisci quidem dolorem eligendi hic quia. Enim quam quidem et adipisci. Minus cupiditate laboriosam cupiditate."
+  },
+  {
+    "id": "2122",
+    "product_name": "exercitationem",
+    "company_name": "da Cruz Freitas e Filhos",
+    "manufacturing_date": "2023-07-01",
+    "expiration_date": "2046-12-23",
+    "serial_number": "BS99 JP0W 7298 1QAM Z0X4 FDTJ SE8K",
+    "storage_instructions": "Repudiandae illo iusto nostrum libero. Nostrum minima mollitia temporibus veritatis excepturi minima laudantium. Neque ullam repudiandae maiores aperiam facere."
+  },
+  {
+    "id": "751",
+    "product_name": "pariatur",
+    "company_name": "Silva",
+    "manufacturing_date": "2023-08-25",
+    "expiration_date": "2055-03-28",
+    "serial_number": "DF99 82EJ 0551 48KA T7H0 JTUU ZM3N",
+    "storage_instructions": "Neque iure expedita quis voluptatum eveniet. Iste quo quasi voluptatem ducimus fuga facilis. Quibusdam amet ullam."
+  },
+  {
+    "id": "2139",
+    "product_name": "mollitia",
+    "company_name": "Vieira Ltda.",
+    "manufacturing_date": "2023-10-07",
+    "expiration_date": "2115-06-22",
+    "serial_number": "WP01 7KTN 9637 648M 90M8 YBSV UF49",
+    "storage_instructions": "Atque eligendi nisi quasi. Tempora veniam fugiat deserunt incidunt magnam accusamus. Aperiam laboriosam beatae necessitatibus enim veritatis."
+  },
+  {
+    "id": "7085",
+    "product_name": "totam",
+    "company_name": "Santos Arag\u00e3o e Filhos",
+    "manufacturing_date": "2023-08-22",
+    "expiration_date": "2116-08-23",
+    "serial_number": "IJ62 I8XL 5750 2EK6 0504 231X NN6W",
+    "storage_instructions": "Ratione reiciendis praesentium. Est quaerat autem delectus dolorum ab."
+  },
+  {
+    "id": "999999",
+    "product_name": "praesentium",
+    "company_name": "moc.aitillom##tu",
+    "manufacturing_date": "2023-08-10",
+    "expiration_date": "2031-11-11",
+    "serial_number": "JQ62 CUL6 6459 6K39 X249 O0OB P944",
+    "storage_instructions": "Laboriosam consequatur eius nobis culpa."
+  },
+  {
+    "id": "3987",
+    "product_name": "alias",
+    "company_name": "Pinto",
+    "manufacturing_date": "2024-04-22",
+    "expiration_date": "2108-11-28",
+    "serial_number": "B649 0I2Z 1086 6G8T V6C3 QQTS LG7S",
+    "storage_instructions": "Adipisci ullam aspernatur fugiat animi ipsam. Vitae delectus debitis ipsam deserunt quibusdam quod molestiae. Eos magnam incidunt sit repellat."
+  },
+  {
+    "id": "9273",
+    "product_name": "possimus",
+    "company_name": "Silva S.A.",
+    "manufacturing_date": "2024-05-15",
+    "expiration_date": "2119-04-10",
+    "serial_number": "X452 IKX3 5561 1867 68T8 CO9D TA5I",
+    "storage_instructions": "Eum blanditiis amet mollitia. Maxime enim illum cumque necessitatibus illo."
+  },
+  {
+    "id": "2967",
+    "product_name": "nihil",
+    "company_name": "Silveira",
+    "manufacturing_date": "2023-10-22",
+    "expiration_date": "2100-12-08",
+    "serial_number": "7Q04 W5P3 8183 2RDS 60A6 6RSE AD24",
+    "storage_instructions": "Molestias odit ducimus cupiditate error excepturi."
+  },
+  {
+    "id": "3619",
+    "product_name": "hic",
+    "company_name": "Caldeira - ME",
+    "manufacturing_date": "2024-01-13",
+    "expiration_date": "2066-12-26",
+    "serial_number": "G884 0IA9 3643 3Z4N Y895 SHU3 JT1W",
+    "storage_instructions": "Quaerat fugit quam dolorum praesentium. Tempore quas ipsa esse error quibusdam adipisci beatae. Libero facilis amet autem aliquid eaque velit. Accusantium ad architecto itaque."
+  },
+  {
+    "id": "1410",
+    "product_name": "iste",
+    "company_name": "Monteiro Pereira Ltda.",
+    "manufacturing_date": "2024-04-27",
+    "expiration_date": "2073-01-10",
+    "serial_number": "ZJ28 KEKO 1544 4KNG S3A6 USDA DE7K",
+    "storage_instructions": "Molestiae ipsum neque occaecati voluptate sed molestias nemo. Illo enim cumque natus."
+  },
+  {
+    "id": "788",
+    "product_name": "ab",
+    "company_name": "Moreira",
+    "manufacturing_date": "2023-07-06",
+    "expiration_date": "2070-02-24",
+    "serial_number": "VB94 6D4M 2740 4ZPF 11J6 GB0J PD3O",
+    "storage_instructions": "Ut repellat consectetur officia magnam voluptatum nemo. Quaerat illo quibusdam."
+  },
+  {
+    "id": "5878",
+    "product_name": "at",
+    "company_name": "Cardoso Novaes - ME",
+    "manufacturing_date": "2024-03-05",
+    "expiration_date": "2040-12-23",
+    "serial_number": "0587 PKDJ 8877 9EDT A1W3 22RE L134",
+    "storage_instructions": "Illum incidunt ut sunt blanditiis nesciunt soluta. Architecto nam iste corrupti. Recusandae autem facere odit consectetur."
+  },
+  {
+    "id": "7525",
+    "product_name": "maxime",
+    "company_name": "Rocha Ara\u00fajo e Filhos",
+    "manufacturing_date": "2023-10-14",
+    "expiration_date": "2039-05-13",
+    "serial_number": "SS28 NJ0P 9654 3DAD I828 YSV8 9H3U",
+    "storage_instructions": "Sint pariatur ipsam recusandae. Perferendis repellat voluptatibus distinctio. Qui hic quas tenetur ratione ut voluptatibus."
+  },
+  {
+    "id": "4206",
+    "product_name": "odio",
+    "company_name": "Campos - EI",
+    "manufacturing_date": "2023-12-25",
+    "expiration_date": "2044-12-23",
+    "serial_number": "KO08 AA0F 3997 2BNQ F426 IG3S R720",
+    "storage_instructions": "Esse exercitationem quaerat ipsa. Sint nisi blanditiis cupiditate laborum."
+  },
+  {
+    "id": "4622",
+    "product_name": "neque",
+    "company_name": "da Mata Azevedo e Filhos",
+    "manufacturing_date": "2024-04-06",
+    "expiration_date": "2027-12-10",
+    "serial_number": "TU10 BB97 9194 1V80 G2N8 170O FX5B",
+    "storage_instructions": "Fuga non consectetur beatae doloribus voluptate. Reprehenderit exercitationem illo quam odit. Neque assumenda tenetur laudantium rerum illo beatae."
+  },
+  {
+    "id": "3269",
+    "product_name": "quia",
+    "company_name": "Pereira",
+    "manufacturing_date": "2024-02-10",
+    "expiration_date": "2058-09-19",
+    "serial_number": "MT07 39BQ 9468 1C3H E2R3 9TLQ GA6O",
+    "storage_instructions": "Explicabo et fuga impedit nisi eum tempora accusamus. Incidunt ut adipisci deserunt cumque totam id modi. Debitis esse ipsam odio."
+  },
+  {
+    "id": "77",
+    "product_name": "molestiae",
+    "company_name": "Viana",
+    "manufacturing_date": "2024-02-09",
+    "expiration_date": "2059-05-06",
+    "serial_number": "2L88 5D3N 4601 8OXP P126 KPWM 8K5F",
+    "storage_instructions": "Quia culpa et laborum veniam illum. Facilis possimus omnis eum."
+  },
+  {
+    "id": "9638",
+    "product_name": "porro",
+    "company_name": "da Cunha Melo S.A.",
+    "manufacturing_date": "2024-04-08",
+    "expiration_date": "2029-03-12",
+    "serial_number": "AE29 P0R0 0973 64BQ 6656 MBH4 C633",
+    "storage_instructions": "Fugit rerum eaque dignissimos non. Nemo esse fugit deserunt aut illo provident."
+  },
+  {
+    "id": "7516",
+    "product_name": "a",
+    "company_name": "Nunes Almeida e Filhos",
+    "manufacturing_date": "2024-04-17",
+    "expiration_date": "2055-12-09",
+    "serial_number": "WO72 WK0T 5765 8KIZ Q7T0 IH9K Y54J",
+    "storage_instructions": "Omnis fugiat fugit esse odio maxime. Expedita praesentium ad inventore harum. Veritatis eius temporibus hic vero cumque."
+  },
+  {
+    "id": "2461",
+    "product_name": "atque",
+    "company_name": "Martins",
+    "manufacturing_date": "2023-06-22",
+    "expiration_date": "2027-02-01",
+    "serial_number": "BI98 1D7M 8073 3S2H R8U4 QMAK 499S",
+    "storage_instructions": "Asperiores ipsa ab consequuntur explicabo. Dolorum dolore voluptatum fugiat repellat explicabo officia. Repudiandae commodi laboriosam tempora provident inventore."
+  },
+  {
+    "id": "7534",
+    "product_name": "at",
+    "company_name": "Cardoso S/A",
+    "manufacturing_date": "2023-07-05",
+    "expiration_date": "2072-08-22",
+    "serial_number": "OJ87 TDLN 9369 5OWU J1G9 EYAZ CZ8N",
+    "storage_instructions": "Amet corrupti ab voluptas. Consectetur quis voluptatibus perferendis ullam. Debitis maiores accusantium quos tempora."
+  },
+  {
+    "id": "5384",
+    "product_name": "itaque",
+    "company_name": "Alves",
+    "manufacturing_date": "2024-06-07",
+    "expiration_date": "2083-04-09",
+    "serial_number": "6I38 U55W 3049 9QI0 O895 743W 0L8W",
+    "storage_instructions": "Perferendis rem eaque in mollitia. Saepe nostrum eius aliquam perferendis sequi."
+  },
+  {
+    "id": "5324",
+    "product_name": "culpa",
+    "company_name": "Costela",
+    "manufacturing_date": "2024-05-21",
+    "expiration_date": "2069-01-03",
+    "serial_number": "VA94 KVMP 9757 7TW2 U793 1DY1 9A68",
+    "storage_instructions": "Recusandae maxime sapiente hic. Deleniti ab explicabo nobis fuga. Consequatur delectus sit in maiores."
+  },
+  {
+    "id": "6492",
+    "product_name": "placeat",
+    "company_name": "Gomes",
+    "manufacturing_date": "2023-07-06",
+    "expiration_date": "2043-11-17",
+    "serial_number": "H610 UQKD 2961 23F9 75P8 RU1E 0G9T",
+    "storage_instructions": "Libero accusantium repellendus nulla minima veritatis ea. Officia aliquam eligendi quam maxime. Illo temporibus eum eum."
+  },
+  {
+    "id": "2772",
+    "product_name": "earum",
+    "company_name": "Melo",
+    "manufacturing_date": "2024-02-03",
+    "expiration_date": "2097-02-07",
+    "serial_number": "4J31 K4M6 0680 4W0Y Y8R7 FU48 BE8Q",
+    "storage_instructions": "Eius magni architecto aliquam animi facilis. Esse ab blanditiis velit."
+  },
+  {
+    "id": "2444",
+    "product_name": "ut",
+    "company_name": "Porto",
+    "manufacturing_date": "2023-07-02",
+    "expiration_date": "2054-01-20",
+    "serial_number": "M933 6YPW 9043 45Z5 45G0 MNR6 5E4G",
+    "storage_instructions": "Error praesentium eum odit. Alias occaecati totam architecto magni hic rem veniam. Omnis rerum mollitia molestias magni."
+  },
+  {
+    "id": "9502",
+    "product_name": "accusamus",
+    "company_name": "Foga\u00e7a",
+    "manufacturing_date": "2023-11-16",
+    "expiration_date": "2035-01-22",
+    "serial_number": "ZM80 25IK 4169 2RIZ I218 HK2A RF57",
+    "storage_instructions": "Accusamus non sequi vitae laudantium delectus perferendis. Minus asperiores quam esse quam. Eos provident veritatis natus ex maxime odio."
+  },
+  {
+    "id": "1765",
+    "product_name": "culpa",
+    "company_name": "da Rosa",
+    "manufacturing_date": "2024-03-18",
+    "expiration_date": "2064-10-13",
+    "serial_number": "Z449 85JJ 1322 72ZJ W1N7 7XGZ L147",
+    "storage_instructions": "Id voluptatibus laudantium quo animi quae error maxime."
+  },
+  {
+    "id": "8434",
+    "product_name": "aliquid",
+    "company_name": "Duarte Gomes Ltda.",
+    "manufacturing_date": "2024-02-02",
+    "expiration_date": "2060-11-08",
+    "serial_number": "HD03 V31Z 7287 3N1I F7S9 IB5Y ST2I",
+    "storage_instructions": "Repudiandae incidunt excepturi accusamus voluptates. Asperiores maxime excepturi molestias corrupti soluta."
+  },
+  {
+    "id": "1289",
+    "product_name": "voluptatem",
+    "company_name": "Melo Jesus e Filhos",
+    "manufacturing_date": "2023-08-31",
+    "expiration_date": "2097-04-04",
+    "serial_number": "1T84 G8FI 0442 1NWY G097 TJPJ 6E42",
+    "storage_instructions": "Ex deserunt fuga beatae ut optio. Repellat doloribus accusantium vel numquam."
+  },
+  {
+    "id": "6180",
+    "product_name": "tenetur",
+    "company_name": "Nascimento Azevedo - ME",
+    "manufacturing_date": "2023-12-12",
+    "expiration_date": "2040-08-15",
+    "serial_number": "WF66 FUNM 0966 8OTA 77T9 UOEE U49F",
+    "storage_instructions": "Labore recusandae delectus veniam dolore inventore. Quas harum perspiciatis dicta. Ex adipisci rerum consequatur corrupti temporibus."
+  },
+  {
+    "id": "3448",
+    "product_name": "dolores",
+    "company_name": "Cardoso - EI",
+    "manufacturing_date": "2024-02-13",
+    "expiration_date": "2109-02-15",
+    "serial_number": "DA96 AQGN 6443 0HE5 Y9I1 X5LN DU2X",
+    "storage_instructions": "Maxime aperiam provident doloremque. A quam qui sit dolor optio. Provident natus molestiae adipisci aliquam doloribus voluptates."
+  },
+  {
+    "id": "4152",
+    "product_name": "necessitatibus",
+    "company_name": "Pires",
+    "manufacturing_date": "2024-01-23",
+    "expiration_date": "2071-04-22",
+    "serial_number": "1B61 HPQJ 1680 26TD E776 SZ1R I658",
+    "storage_instructions": "Aspernatur ex aliquid consequuntur. Debitis error facilis temporibus non necessitatibus."
+  },
+  {
+    "id": "7198",
+    "product_name": "omnis",
+    "company_name": "Cardoso",
+    "manufacturing_date": "2024-01-08",
+    "expiration_date": "2093-01-16",
+    "serial_number": "YK43 OUD1 1499 6QED E0J7 5VYO WB2A",
+    "storage_instructions": "Asperiores aliquid fugit ut ea molestiae sequi aliquam. Nisi officiis veritatis voluptas voluptatibus exercitationem dolorum minus."
+  },
+  {
+    "id": "2422",
+    "product_name": "possimus",
+    "company_name": "Castro",
+    "manufacturing_date": "2023-08-11",
+    "expiration_date": "2088-01-28",
+    "serial_number": "WF62 ES23 4457 6CJ8 M7V4 H22Z G50P",
+    "storage_instructions": "Consequuntur non autem itaque ex quo. Maxime dolorem omnis porro voluptatum voluptatem magni ex."
+  },
+  {
+    "id": "1834",
+    "product_name": "nisi",
+    "company_name": "Castro Gomes S.A.",
+    "manufacturing_date": "2023-11-02",
+    "expiration_date": "2104-11-12",
+    "serial_number": "8O95 ODBN 1024 0OX8 R1M3 MSE1 JW7U",
+    "storage_instructions": "Id repellendus fugit laudantium aperiam perspiciatis distinctio. Modi quia fugit deleniti. Doloremque ipsa quibusdam voluptate eligendi."
+  },
+  {
+    "id": "967",
+    "product_name": "illum",
+    "company_name": "Lima Costela Ltda.",
+    "manufacturing_date": "2024-04-17",
+    "expiration_date": "2058-02-14",
+    "serial_number": "NC29 YAW9 4993 0TAL O982 RVMB VH8F",
+    "storage_instructions": "Doloremque cumque nihil quis nemo ipsum. Odio voluptates ipsa non laudantium quis dolores."
+  },
+  {
+    "id": "2329",
+    "product_name": "eaque",
+    "company_name": "Mendes Ltda.",
+    "manufacturing_date": "2024-02-17",
+    "expiration_date": "2081-06-24",
+    "serial_number": "IC71 6JOY 2351 91XS Q336 FJDY 6664",
+    "storage_instructions": "Reprehenderit voluptate accusantium. Nulla assumenda officiis accusamus."
+  },
+  {
+    "id": "4049",
+    "product_name": "deserunt",
+    "company_name": "da Cunha",
+    "manufacturing_date": "2024-05-25",
+    "expiration_date": "2029-01-10",
+    "serial_number": "IJ12 6I71 3277 6ESP 7104 PKQY JL23",
+    "storage_instructions": "Quas debitis quidem nesciunt numquam tempora iure. Dicta itaque atque ad. Voluptate molestias quaerat deleniti aut."
+  },
+  {
+    "id": "5167",
+    "product_name": "provident",
+    "company_name": "Porto",
+    "manufacturing_date": "2023-06-30",
+    "expiration_date": "2082-08-09",
+    "serial_number": "2B01 GFB2 8331 41Z5 P2K3 H606 YC29",
+    "storage_instructions": "Omnis quisquam esse a eveniet provident mollitia. Inventore quae ex porro nulla maiores. Sed repellendus nisi dicta."
+  },
+  {
+    "id": "3257",
+    "product_name": "veritatis",
+    "company_name": "Caldeira Foga\u00e7a S.A.",
+    "manufacturing_date": "2023-08-11",
+    "expiration_date": "2033-03-05",
+    "serial_number": "1V50 FE7B 8658 0G1P 88Q4 58QE XB2L",
+    "storage_instructions": "Nulla ipsum veritatis suscipit. Fuga tempore ducimus quisquam. Molestias ducimus assumenda expedita repudiandae amet rem assumenda."
+  },
+  {
+    "id": "7432",
+    "product_name": "debitis",
+    "company_name": "Ramos",
+    "manufacturing_date": "2024-01-08",
+    "expiration_date": "2062-04-06",
+    "serial_number": "XD14 EL2T 5186 9334 N621 ELMK F32N",
+    "storage_instructions": "Deleniti sit quo quibusdam soluta provident sed. Dignissimos quam rerum natus ut eos."
+  },
+  {
+    "id": "9751",
+    "product_name": "neque",
+    "company_name": "da Cunha",
+    "manufacturing_date": "2023-10-24",
+    "expiration_date": "2072-10-19",
+    "serial_number": "2Z76 DVLN 5600 9CM7 Q482 5S3M QG25",
+    "storage_instructions": "Sunt consequuntur nemo eligendi aliquam est cupiditate. Voluptas cumque dignissimos deleniti quidem quae commodi. Possimus animi quisquam consequuntur deserunt quaerat dolores."
+  },
+  {
+    "id": "3260",
+    "product_name": "earum",
+    "company_name": "Costela - ME",
+    "manufacturing_date": "2024-03-18",
+    "expiration_date": "2044-12-28",
+    "serial_number": "BP95 3RMI 8196 3KC4 V7H2 MADJ Z51O",
+    "storage_instructions": "Nulla explicabo ipsa odio. Minus pariatur quaerat vitae quam atque quae. Incidunt tempora consectetur reiciendis sapiente cupiditate ad cum. Fuga veritatis vero minus quidem."
+  },
+  {
+    "id": "1375",
+    "product_name": "sequi",
+    "company_name": "da Cruz",
+    "manufacturing_date": "2023-08-03",
+    "expiration_date": "2103-12-10",
+    "serial_number": "8N19 B2VX 8089 2E05 Q1B2 CXN2 TF6W",
+    "storage_instructions": "Accusamus possimus vero aperiam neque. Ut commodi earum nobis. Praesentium ullam est officia."
+  },
+  {
+    "id": "7539",
+    "product_name": "accusamus",
+    "company_name": "Arag\u00e3o Ltda.",
+    "manufacturing_date": "2023-07-30",
+    "expiration_date": "2090-04-28",
+    "serial_number": "GV70 ZIN9 6674 9J91 F370 6ZJ3 U90T",
+    "storage_instructions": "Repellat nostrum suscipit nihil dolore sed. Sit fuga laboriosam voluptates."
+  },
+  {
+    "id": "1335",
+    "product_name": "doloribus",
+    "company_name": "Moreira - ME",
+    "manufacturing_date": "2023-09-29",
+    "expiration_date": "2028-10-14",
+    "serial_number": "GE28 XGET 6421 2DQJ G139 TC7I 5X8S",
+    "storage_instructions": "Quibusdam consequuntur esse consequatur ipsam nobis eaque. Minus id esse ratione animi."
+  },
+  {
+    "id": "9129",
+    "product_name": "dicta",
+    "company_name": "Mendes e Filhos",
+    "manufacturing_date": "2023-09-26",
+    "expiration_date": "2064-01-15",
+    "serial_number": "C886 MR5B 5865 1HZT 9900 2TVD 283N",
+    "storage_instructions": "Ex nobis unde odio iusto cumque. Optio laborum pariatur adipisci quibusdam nisi. Ratione molestias expedita tenetur a soluta."
+  },
+  {
+    "id": "4819",
+    "product_name": "eligendi",
+    "company_name": "Fernandes",
+    "manufacturing_date": "2024-05-17",
+    "expiration_date": "2071-10-22",
+    "serial_number": "3Y94 Q77P 1140 7VQT 26B0 6UXY JC4D",
+    "storage_instructions": "Placeat illo aliquid fugit beatae architecto sapiente. Adipisci soluta error alias. Voluptas distinctio inventore nulla odio."
+  },
+  {
+    "id": "8114",
+    "product_name": "ab",
+    "company_name": "Mendes Lopes e Filhos",
+    "manufacturing_date": "2024-04-03",
+    "expiration_date": "2094-08-26",
+    "serial_number": "PS43 CO0J 9903 1JDW K226 C2PV LO6C",
+    "storage_instructions": "Minus deserunt fugiat. Voluptatibus omnis alias tempora nobis quisquam architecto. Voluptate assumenda ipsa nam molestiae voluptatem doloremque."
+  },
+  {
+    "id": "3849",
+    "product_name": "laudantium",
+    "company_name": "Freitas da Concei\u00e7\u00e3o - ME",
+    "manufacturing_date": "2023-07-24",
+    "expiration_date": "2122-04-30",
+    "serial_number": "0F95 8YD6 5595 1HS0 O1Q5 NWPT K671",
+    "storage_instructions": "Eveniet ea quibusdam reiciendis error facilis. Facere nostrum aspernatur enim ipsa labore illo."
+  },
+  {
+    "id": "3548",
+    "product_name": "distinctio",
+    "company_name": "Costa e Filhos",
+    "manufacturing_date": "2024-05-04",
+    "expiration_date": "2078-07-19",
+    "serial_number": "EZ63 JR2E 5766 9I5H S6I8 69QR EK6H",
+    "storage_instructions": "Facilis labore aliquam ullam rem. Totam non numquam in vitae."
+  },
+  {
+    "id": "2002",
+    "product_name": "labore",
+    "company_name": "Foga\u00e7a Cunha - ME",
+    "manufacturing_date": "2023-08-21",
+    "expiration_date": "2089-04-26",
+    "serial_number": "NM81 ECWW 2039 9H07 K808 AM6I I01P",
+    "storage_instructions": "Recusandae dolore hic. Maiores laboriosam ipsum veniam fugit inventore nihil. Sed incidunt quidem voluptatem ipsam exercitationem."
+  },
+  {
+    "id": "2131",
+    "product_name": "error",
+    "company_name": "Peixoto",
+    "manufacturing_date": "2024-04-23",
+    "expiration_date": "2046-02-01",
+    "serial_number": "M763 BX4U 5550 1AIP P0M8 ROYY S53S",
+    "storage_instructions": "Perferendis at voluptatum asperiores. Delectus qui tenetur pariatur."
+  },
+  {
+    "id": "1396",
+    "product_name": "vel",
+    "company_name": "Monteiro",
+    "manufacturing_date": "2023-12-05",
+    "expiration_date": "2031-05-08",
+    "serial_number": "YY76 Y89J 6927 79T1 04V7 8K37 946K",
+    "storage_instructions": "Nam quae beatae. Asperiores laudantium sed odio neque perspiciatis."
+  }
+]
