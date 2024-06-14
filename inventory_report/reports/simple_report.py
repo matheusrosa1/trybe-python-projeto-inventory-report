@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import date, datetime
 from typing import List
 
 from inventory_report.inventory import Inventory
@@ -28,8 +28,8 @@ class SimpleReport:
         oldest_date = None
         for inventory in self.inventories:
             for product in inventory.data:
-                manufacturing_date = datetime.strptime(
-                    product.manufacturing_date, "%Y-%m-%d"
+                manufacturing_date = date.fromisoformat(
+                    product.manufacturing_date
                 )
                 if oldest_date is None or manufacturing_date < oldest_date:
                     oldest_date = manufacturing_date
@@ -44,9 +44,7 @@ class SimpleReport:
         closest_date = None
         for inventory in self.inventories:
             for product in inventory.data:
-                expiration_date = datetime.strptime(
-                    product.expiration_date, "%Y-%m-%d"
-                ).date()
+                expiration_date = date.fromisoformat(product.expiration_date)
                 if expiration_date >= today and (
                     closest_date is None or expiration_date < closest_date
                 ):
